@@ -14,6 +14,6 @@ El código abierto es un modelo de desarrollo de software basado en la colaborac
 Un entorno de desarrollo integrado​​ o entorno de desarrollo interactivo, en inglés Integrated Development Environment, es una aplicación informática que proporciona servicios integrales para facilitarle al desarrollador o programador el desarrollo de software
 **Modularidad:**
 en programación modular y más específicamente en programación orientada a objetos, la propiedad que permite subdividir una aplicación en partes más pequeñas (llamadas módulos), cada una de las cuales debe ser tan independiente como sea posible de la aplicación en sí y de las restantes partes.
-**prosoft: **
+**prosoft:**
 Es el programa para el Desarrollo de la Industria del Software y la Innovación. Siendo un programa de la Secretaria de Economía, es una política pública que fomenta al sector de Tecnologías de la Información (TI) en México y la innovación en los sectores estratégicos.
 
